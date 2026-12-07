@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yadigarcinaralti.com/sitemap.xml
+Sitemap: https://www.yadigarcinaralti.com/sitemap.xml
